@@ -1,5 +1,11 @@
 # Resume Match Lab
 
+**[Try the public live demo](https://resume-match-lab-vaishali.tautbeetle16384.chatgpt.site)**
+
+The demo is a browser-only React implementation in the `demo/` directory using the same curated skill dictionary and matching approach, with PDF.js for client-side extraction. Resume inputs never need to leave the browser. The original full-stack Django REST API implementation remains in `backend/` and `frontend/`. The live demo does not deploy the Python server.
+
+To develop the browser demo locally: `cd demo && npm ci && npm run dev`. Run its matcher tests with `node --test src/engine.test.js`.
+
 A full-stack resume-to-job description comparison tool for **job seekers**. Upload a text-based PDF or paste resume text, enter a technical job description, and see an explainable keyword comparison. This is a learning/portfolio project, not a candidate-screening system or commercial ATS.
 
 ## Features
