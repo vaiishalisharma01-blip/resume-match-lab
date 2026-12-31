@@ -1,6 +1,6 @@
 # Resume Match Lab
 
-**[Try the public live demo](https://resume-match-lab-vaishali.tautbeetle16384.chatgpt.site)**
+**[Try the public live demo](https://vaiishalisharma01-blip.github.io/resume-match-lab/)**
 
 The demo is a browser-only React implementation in the `demo/` directory using the same curated skill dictionary and matching approach, with PDF.js for client-side extraction. Resume inputs never need to leave the browser. The original full-stack Django REST API implementation remains in `backend/` and `frontend/`. The live demo does not deploy the Python server.
 
