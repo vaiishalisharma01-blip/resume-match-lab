@@ -1,1 +1,14 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d29"><meta name="description" content="Resume Match Lab — compare your own resume with a technical job description using transparent skill matching."><title>Resume Match Lab</title></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d29"><meta name="description" content="Resume Match Lab — compare your own resume with a technical job description using transparent skill matching."><title>Resume Match Lab</title><script>
+  // Keep shareable URLs free of campaign-tracking parameters.
+  (() => {
+    const url = new URL(window.location.href);
+    let changed = false;
+    for (const key of Array.from(url.searchParams.keys())) {
+      if (key.toLowerCase().startsWith('utm_')) {
+        url.searchParams.delete(key);
+        changed = true;
+      }
+    }
+    if (changed) window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+  })();
+</script></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
